@@ -2,7 +2,7 @@
 
 > Tools that bring Windows habits to macOS for people who switched from a PC.
 
-![Entries](https://img.shields.io/badge/entries-20-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-21-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Belongs here: macOS apps that restore a behaviour people know from Windows, such as window snapping, a taskbar and Start menu, Alt+Tab between windows, PC keyboard and mouse behaviour, clipboard history, a dual-pane file manager or a Notepad-style editor, plus tools for running or reaching Windows from a Mac. Open-source and closed-source apps are both accepted as long as they are maintained. Does not belong here: general Mac apps with no link to a Windows habit, tools that do not run on macOS and abandoned projects.
 
@@ -26,6 +26,7 @@ Snapping, tiling and switching between windows.
 - [Amethyst](https://katalog.nks-hub.cz/en/entries/amethyst) - Tiling window manager that arranges open windows into layouts automatically and is controlled from the keyboard. · [web](https://ianyh.com/amethyst/) · [repo](https://github.com/ianyh/Amethyst) ![stars](https://img.shields.io/github/stars/ianyh/Amethyst?style=flat)
 - [Loop](https://katalog.nks-hub.cz/en/entries/loop) - Window manager that snaps windows to halves, quarters and custom sizes through a radial menu or keyboard shortcuts. · [repo](https://github.com/mrkai77/Loop) ![stars](https://img.shields.io/github/stars/mrkai77/Loop?style=flat)
 - [Rectangle](https://katalog.nks-hub.cz/en/entries/rectangle) - Moves and resizes windows with keyboard shortcuts or by dragging them to a screen edge, like Snap in Windows. · [web](https://rectangleapp.com/) · [repo](https://github.com/rxhanson/Rectangle) ![stars](https://img.shields.io/github/stars/rxhanson/Rectangle?style=flat)
+- [Riffle – window switcher](https://katalog.nks-hub.cz/en/entries/riffle-window-switcher) - Switches between individual windows on every desktop with Option+Tab, with live previews and search that tolerates typos. · [web](https://appriffle.com/) · [repo](https://github.com/dorukyksl/riffle) ![stars](https://img.shields.io/github/stars/dorukyksl/riffle?style=flat)
 
 ## Taskbar and Start menu
 
