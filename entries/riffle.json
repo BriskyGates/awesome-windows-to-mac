@@ -1,0 +1,11 @@
+{
+  "name": "Riffle – window switcher",
+  "url": "https://appriffle.com/",
+  "repository": "https://github.com/dorukyksl/riffle",
+  "description": "Switches between individual windows on every desktop with Option+Tab, with live previews and search that tolerates typos.",
+  "kind": "software",
+  "section": "window-management",
+  "tags": ["window-switcher", "keyboard-shortcuts", "windows-to-mac"],
+  "license": "GPL-3.0",
+  "platforms": ["macos"]
+}
