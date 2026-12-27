@@ -20,11 +20,11 @@
   "images": [
     {
       "file": "home.webp",
-      "alt": "Glide for Mac main dashboard showing mouse scroll reversal, window snapping, and gesture status"
+      "alt": "Glide Home showing gesture activity, usage statistics and a practice area with a matched gesture."
     },
     {
       "file": "gestures.webp",
-      "alt": "Glide for Mac gestures panel listing mouse stroke mappings for window snapping and shortcuts"
+      "alt": "Gesture Rules showing mouse strokes for Back, Forward, Close Current Tab or Window, and Switch Windows."
     }
   ]
 }

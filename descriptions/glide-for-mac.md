@@ -6,7 +6,7 @@ Glide for Mac brings those habits into one native utility: independent external 
 
 ## What it needs
 
-macOS 13 or later, on Apple silicon or Intel. Accessibility permission is required for scroll interception, window snapping, and switching windows. Screen Recording permission is not required for the Option+Tab window switcher.
+macOS 13 or later, on Apple silicon or Intel. Accessibility and Input Monitoring permissions are required for scroll interception, mouse gestures, window snapping, and switching windows. Screen Recording is optional for window previews; the default Option+Tab switcher works without it.
 
 ## Licence and price
 
